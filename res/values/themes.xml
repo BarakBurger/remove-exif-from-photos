@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 16 draws an app targeting API 36 edge to edge and ignores
+     statusBarColor and navigationBarColor, so they are not set here. The window
+     background is, because it is what shows in the launch animation before the
+     activity has drawn anything, and the wrong one flashes white at night. -->
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window</item>
+        <item name="android:colorAccent">@color/accent</item>
+    </style>
+</resources>

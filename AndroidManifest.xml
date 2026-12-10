@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- No uses-permission of any kind. The system photo picker hands over one
+     photo, and the clean copy leaves through CleanFilesProvider, so there is
+     nothing left to ask the person for. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.cmein.exif"
+    android:versionCode="1"
+    android:versionName="1.0.0">
+
+    <application
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:theme="@style/AppTheme"
+        android:allowBackup="false"
+        android:supportsRtl="true"
+        android:hardwareAccelerated="true">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Share a photo here from the gallery, a chat or a file manager.
+                 A photo handed over by another app arrives through that app's
+                 own provider, which is also the one way the coordinates are
+                 not blanked out before this app ever sees them. -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="image/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:mimeType="image/*" />
+            </intent-filter>
+        </activity>
+
+        <provider
+            android:name=".CleanFilesProvider"
+            android:authorities="com.cmein.exif.clean"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+    </application>
+</manifest>

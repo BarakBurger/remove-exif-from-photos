@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only the two colours the window itself needs before the activity draws.
+     Everything else lives in Design.java, where light and dark are one pair. -->
+<resources>
+    <color name="window">#FFF5F7FA</color>
+    <color name="accent">#FF1E3A5F</color>
+</resources>
