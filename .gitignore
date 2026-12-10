@@ -4,3 +4,14 @@ build/
 .DS_Store
 .idea/
 *.iml
+
+# Build output and signing material. A keystore or its password must
+# never reach the repository.
+*.apks
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pass
+keystore.properties
+signing.properties
