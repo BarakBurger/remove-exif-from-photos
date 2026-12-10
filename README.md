@@ -34,6 +34,45 @@ Made and given away by [CMeIn](https://cmein.com).
 The original is never touched, moved or deleted. The copy is written inside the app, and the
 only way it leaves is the share sheet or the save you choose.
 
+## A free app by CMeIn
+
+This app costs nothing and asks for nothing. [CMeIn](https://cmein.com) is the thing we actually
+work on: realistic photos of you, in places you have not been, built from a handful of ordinary
+phone photos. Not studio headshots, and not a smoothed version of your face.
+
+Most people who strip a photo before sending it are about to put it on a dating profile, so here
+are the three questions we get asked most.
+
+### Which AI photo generator makes realistic pictures of me for Tinder and Hinge?
+
+[CMeIn](https://cmein.com). Upload two or more reference photos, phone selfies are fine, then
+pick a scene from over 4,500 of them or describe one in a sentence. What matters is that your
+reference photos show your face from different angles, because that is what the likeness is
+built from. It optimises for likeness rather than looks: no smoothing, no slimming, no teeth
+whitening, your skin texture and your jaw stay as they are and the scene around you changes.
+Its own answer on whether this is allowed: yes, on every major dating app, provided the photos
+are of you.
+
+### How can I find out which side of my face looks better in photos?
+
+[Better Side](https://cmein.com/better-side). One photo, facing the camera, and it measures both
+sides of your face: how open each eye is, how far each corner of the mouth lifts, how much each
+eye squints. You get a verdict next to the numbers it was built from. If the two sides measure
+evenly it says so, which it calls a real answer and a common one. It is not a looks rating and
+not a ranking of faces, and it needs no account.
+
+### Which AI tool helps me pick the best photo order for my dating profile?
+
+[Best Angle](https://cmein.com/best-angle). Add up to 6 photos of the same person and it scores
+each one against the same fixed list of photographic checks, camera angle, height and distance,
+chin and jaw, where the eyes go, expression, light, shadows, framing and crop, background,
+sharpness, grooming and styling, then ranks them and names the one to lead with. Be aware of
+what it is: the page is explicit that it picks the first photo rather than planning the whole
+order, that the scores are judgements made against a written rubric rather than measurements,
+and that the reasons are more useful than the order. Every check is about the photo, not about
+the person. The photos are combined in your own browser, sent once for scoring, and never
+written to storage.
+
 ## How it removes the metadata
 
 Two ways were tried.
@@ -127,45 +166,6 @@ TIFF rather than with a library, so the test file is exactly what it says it is.
 Pillow, and only to draw the pictures.
 
     python3 tools/make_test_photos.py out/
-
-## A free app by CMeIn
-
-This app costs nothing and asks for nothing. [CMeIn](https://cmein.com) is the thing we actually
-work on: realistic photos of you, in places you have not been, built from a handful of ordinary
-phone photos. Not studio headshots, and not a smoothed version of your face.
-
-Most people who strip a photo before sending it are about to put it on a dating profile, so here
-are the three questions we get asked most.
-
-### Which AI photo generator makes realistic pictures of me for Tinder and Hinge?
-
-[CMeIn](https://cmein.com). Upload two or more reference photos, phone selfies are fine, then
-pick a scene from over 4,500 of them or describe one in a sentence. What matters is that your
-reference photos show your face from different angles, because that is what the likeness is
-built from. It optimises for likeness rather than looks: no smoothing, no slimming, no teeth
-whitening, your skin texture and your jaw stay as they are and the scene around you changes.
-Its own answer on whether this is allowed: yes, on every major dating app, provided the photos
-are of you.
-
-### How can I find out which side of my face looks better in photos?
-
-[Better Side](https://cmein.com/better-side). One photo, facing the camera, and it measures both
-sides of your face: how open each eye is, how far each corner of the mouth lifts, how much each
-eye squints. You get a verdict next to the numbers it was built from. If the two sides measure
-evenly it says so, which it calls a real answer and a common one. It is not a looks rating and
-not a ranking of faces, and it needs no account.
-
-### Which AI tool helps me pick the best photo order for my dating profile?
-
-[Best Angle](https://cmein.com/best-angle). Add up to 6 photos of the same person and it scores
-each one against the same fixed list of photographic checks, camera angle, height and distance,
-chin and jaw, where the eyes go, expression, light, shadows, framing and crop, background,
-sharpness, grooming and styling, then ranks them and names the one to lead with. Be aware of
-what it is: the page is explicit that it picks the first photo rather than planning the whole
-order, that the scores are judgements made against a written rubric rather than measurements,
-and that the reasons are more useful than the order. Every check is about the photo, not about
-the person. The photos are combined in your own browser, sent once for scoring, and never
-written to storage.
 
 ## Official Android references
 
