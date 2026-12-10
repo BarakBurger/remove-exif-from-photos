@@ -1,0 +1,25 @@
+A photo file carries more than the picture. Where it was taken, when, on what phone, with what settings, sometimes who took it. This shows you all of it, then writes a copy with it removed.
+
+WHAT IT SHOWS
+
+Coordinates, altitude and direction. The date and time, with the time zone. The make, model and software of the device. Camera settings: aperture, shutter, ISO, focal length, flash, white balance. Author, copyright, description, comment and the maker's own private block.
+
+Six decimal places of latitude is a few metres. If the photo was taken at home, that is your front door.
+
+WHAT IT REMOVES
+
+Everything above. The copy is checked after writing, and if anything survived, the app refuses to hand it over.
+
+For JPEG and PNG the picture itself is copied across untouched, so nothing is re-encoded and no quality is lost.
+
+ABOUT COORDINATES FROM YOUR GALLERY
+
+Android blanks out GPS tags for any app that asks for no location permission, and this one asks for none. The tags are still in the file, and anyone you send it to can read them. Share a photo into this app instead of picking it from the gallery and the real position shows.
+
+WHAT IT ASKS FOR
+
+Nothing at all. No runtime permissions and none in the manifest. No account, no ads, no analytics, no network.
+
+OPEN SOURCE
+
+MIT licensed. The source is on GitHub.
